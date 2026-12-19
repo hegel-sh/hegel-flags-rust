@@ -1,0 +1,87 @@
+{
+  "description": "errors",
+  "ruleset": {
+    "format": "hegel.flags/v1",
+    "environment": "production",
+    "version": 1,
+    "flags": {
+      "bad": {
+        "kind": "boolean",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          true,
+          false
+        ],
+        "on": true,
+        "offVariation": 3,
+        "rules": [],
+        "default": {
+          "variation": 1
+        }
+      },
+      "future": {
+        "kind": "boolean",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          true,
+          false
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [],
+        "default": {
+          "new": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "flag": "missing",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": null,
+        "variation": null,
+        "reason": {
+          "kind": "error",
+          "error": "flag_not_found"
+        }
+      }
+    },
+    {
+      "flag": "bad",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": null,
+        "variation": null,
+        "reason": {
+          "kind": "error",
+          "error": "malformed_flag"
+        }
+      }
+    },
+    {
+      "flag": "future",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": null,
+        "variation": null,
+        "reason": {
+          "kind": "error",
+          "error": "unsupported"
+        }
+      }
+    }
+  ]
+}

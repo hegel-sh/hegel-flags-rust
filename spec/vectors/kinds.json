@@ -1,0 +1,107 @@
+{
+  "description": "kinds",
+  "ruleset": {
+    "format": "hegel.flags/v1",
+    "environment": "production",
+    "version": 1,
+    "flags": {
+      "string": {
+        "kind": "string",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          "a",
+          "b"
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [],
+        "default": {
+          "variation": 1
+        }
+      },
+      "number": {
+        "kind": "number",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          1,
+          2
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [],
+        "default": {
+          "variation": 1
+        }
+      },
+      "json": {
+        "kind": "json",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          null,
+          {
+            "a": [
+              true
+            ]
+          }
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [],
+        "default": {
+          "variation": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "flag": "string",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": "b",
+        "variation": 1,
+        "reason": {
+          "kind": "default"
+        }
+      }
+    },
+    {
+      "flag": "number",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": 2,
+        "variation": 1,
+        "reason": {
+          "kind": "default"
+        }
+      }
+    },
+    {
+      "flag": "json",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": {
+          "a": [
+            true
+          ]
+        },
+        "variation": 1,
+        "reason": {
+          "kind": "default"
+        }
+      }
+    }
+  ]
+}

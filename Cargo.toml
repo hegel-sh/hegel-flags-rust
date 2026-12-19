@@ -1,0 +1,3 @@
+[workspace]
+members = ["rust/hegel-flags", "rust/hegel-flags-eval"]
+resolver = "3"

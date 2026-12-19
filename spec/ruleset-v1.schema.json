@@ -1,0 +1,218 @@
+{
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "hegel.flags/v1"
+    },
+    "environment": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,31}$"
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "flags": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9]*([._-][a-z0-9]+)*$",
+        "maxLength": 64
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/flag"
+      }
+    }
+  },
+  "required": [
+    "format",
+    "environment",
+    "version",
+    "flags"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "flag": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "boolean",
+            "number",
+            "string",
+            "json"
+          ]
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "salt": {
+          "type": "string",
+          "pattern": "^[0-9a-hjkmnp-tv-z]{16}$"
+        },
+        "variations": {
+          "type": "array",
+          "items": {},
+          "minItems": 2,
+          "maxItems": 20,
+          "uniqueItems": true
+        },
+        "on": {
+          "type": "boolean"
+        },
+        "offVariation": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 19
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          },
+          "minItems": 0,
+          "maxItems": 50
+        },
+        "default": {
+          "$ref": "#/$defs/serve"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "salt",
+        "variations",
+        "on",
+        "offVariation",
+        "rules",
+        "default"
+      ]
+    },
+    "rule": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]{1,16}$"
+        },
+        "clauses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/clause"
+          },
+          "minItems": 1,
+          "maxItems": 10
+        },
+        "serve": {
+          "$ref": "#/$defs/serve"
+        }
+      },
+      "required": [
+        "id",
+        "clauses",
+        "serve"
+      ]
+    },
+    "clause": {
+      "type": "object",
+      "properties": {
+        "attribute": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,63}$"
+        },
+        "op": {
+          "enum": [
+            "in",
+            "not_in",
+            "starts_with",
+            "ends_with",
+            "contains",
+            "lt",
+            "lte",
+            "gt",
+            "gte"
+          ]
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 100
+        }
+      },
+      "required": [
+        "attribute",
+        "op",
+        "values"
+      ]
+    },
+    "serve": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "variation": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 19
+            }
+          },
+          "required": [
+            "variation"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "rollout": {
+              "type": "object",
+              "properties": {
+                "bucketBy": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,63}$"
+                },
+                "weights": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "variation": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 19
+                      },
+                      "weight": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 100000
+                      }
+                    },
+                    "required": [
+                      "variation",
+                      "weight"
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 20
+                }
+              },
+              "required": [
+                "weights"
+              ]
+            }
+          },
+          "required": [
+            "rollout"
+          ]
+        }
+      ]
+    }
+  }
+}

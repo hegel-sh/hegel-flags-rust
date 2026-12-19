@@ -1,0 +1,76 @@
+{
+  "description": "rule order",
+  "ruleset": {
+    "format": "hegel.flags/v1",
+    "environment": "production",
+    "version": 1,
+    "flags": {
+      "checkout": {
+        "kind": "boolean",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          true,
+          false
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [
+          {
+            "id": "r1",
+            "clauses": [
+              {
+                "attribute": "plan",
+                "op": "in",
+                "values": [
+                  "pro"
+                ]
+              }
+            ],
+            "serve": {
+              "variation": 0
+            }
+          },
+          {
+            "id": "r2",
+            "clauses": [
+              {
+                "attribute": "plan",
+                "op": "in",
+                "values": [
+                  "pro"
+                ]
+              }
+            ],
+            "serve": {
+              "variation": 1
+            }
+          }
+        ],
+        "default": {
+          "variation": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "flag": "checkout",
+      "context": {
+        "key": "u1",
+        "attributes": {
+          "plan": "pro"
+        }
+      },
+      "expect": {
+        "value": true,
+        "variation": 0,
+        "reason": {
+          "kind": "rule_match",
+          "index": 0,
+          "id": "r1"
+        }
+      }
+    }
+  ]
+}

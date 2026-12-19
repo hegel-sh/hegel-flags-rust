@@ -1,0 +1,57 @@
+{
+  "description": "missing attributes",
+  "ruleset": {
+    "format": "hegel.flags/v1",
+    "environment": "production",
+    "version": 1,
+    "flags": {
+      "checkout": {
+        "kind": "boolean",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          true,
+          false
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [
+          {
+            "id": "r1",
+            "clauses": [
+              {
+                "attribute": "plan",
+                "op": "not_in",
+                "values": [
+                  "pro"
+                ]
+              }
+            ],
+            "serve": {
+              "variation": 0
+            }
+          }
+        ],
+        "default": {
+          "variation": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "flag": "checkout",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": false,
+        "variation": 1,
+        "reason": {
+          "kind": "default"
+        }
+      }
+    }
+  ]
+}

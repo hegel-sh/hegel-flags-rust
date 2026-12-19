@@ -1,0 +1,71 @@
+{
+  "description": "rollouts",
+  "ruleset": {
+    "format": "hegel.flags/v1",
+    "environment": "production",
+    "version": 1,
+    "flags": {
+      "checkout": {
+        "kind": "boolean",
+        "version": 1,
+        "salt": "k3j9q2m8x7c4v1b6",
+        "variations": [
+          true,
+          false
+        ],
+        "on": true,
+        "offVariation": 1,
+        "rules": [],
+        "default": {
+          "rollout": {
+            "bucketBy": "plan",
+            "weights": [
+              {
+                "variation": 0,
+                "weight": 25000
+              },
+              {
+                "variation": 1,
+                "weight": 75000
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "flag": "checkout",
+      "context": {
+        "key": "u1",
+        "attributes": {}
+      },
+      "expect": {
+        "value": true,
+        "variation": 0,
+        "reason": {
+          "kind": "default",
+          "bucket": 0
+        }
+      }
+    },
+    {
+      "flag": "checkout",
+      "context": {
+        "key": "u1",
+        "attributes": {
+          "plan": "u1"
+        }
+      },
+      "expect": {
+        "value": false,
+        "variation": 1,
+        "reason": {
+          "kind": "default",
+          "bucket": 28321
+        }
+      }
+    }
+  ]
+}

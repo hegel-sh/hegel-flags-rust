@@ -1,0 +1,20 @@
+[package]
+name = "hegel-flags-eval"
+description = "Local feature flag evaluation for Hegel (hegel-flags-eval)"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+license = "MIT OR Apache-2.0"
+publish = false
+repository = "https://github.com/hegel-sh/hegel-flags-rust"
+documentation = "https://docs.rs/hegel-flags-eval"
+keywords = ["feature-flags", "feature-toggles", "rollout", "sdk"]
+categories = ["config", "development-tools"]
+
+[features]
+default = ["json"]
+json = ["dep:serde", "dep:serde_json"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", features = ["float_roundtrip"], optional = true }

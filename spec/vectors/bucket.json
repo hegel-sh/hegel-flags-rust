@@ -1,0 +1,362 @@
+[
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 0,
+    "bucket": 61617
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 1,
+    "bucket": 25595
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 2,
+    "bucket": 99857
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 3,
+    "bucket": 14410
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 4,
+    "bucket": 17784
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 5,
+    "bucket": 94006
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 6,
+    "bucket": 22235
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 7,
+    "bucket": 80651
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 8,
+    "bucket": 11402
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 9,
+    "bucket": 80260
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 10,
+    "bucket": 79463
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 11,
+    "bucket": 79315
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 12,
+    "bucket": 22868
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 13,
+    "bucket": 48338
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 14,
+    "bucket": 28341
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 15,
+    "bucket": 31399
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 16,
+    "bucket": 4702
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 17,
+    "bucket": 94889
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 18,
+    "bucket": 16874
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 19,
+    "bucket": 36755
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 20,
+    "bucket": 15935
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 21,
+    "bucket": 33633
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 22,
+    "bucket": 16781
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 23,
+    "bucket": 25298
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 24,
+    "bucket": 10465
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 25,
+    "bucket": 94501
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 26,
+    "bucket": 89566
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 27,
+    "bucket": 72148
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 28,
+    "bucket": 17542
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 29,
+    "bucket": 21401
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 30,
+    "bucket": 45936
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 31,
+    "bucket": 46409
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 32,
+    "bucket": 64019
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 33,
+    "bucket": 64364
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 34,
+    "bucket": 74897
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 35,
+    "bucket": 93543
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 36,
+    "bucket": 85949
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 37,
+    "bucket": 14188
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 38,
+    "bucket": 53149
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 39,
+    "bucket": 37652
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 40,
+    "bucket": 35459
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 41,
+    "bucket": 14637
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 42,
+    "bucket": 78181
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 43,
+    "bucket": 29554
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 44,
+    "bucket": 70835
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 45,
+    "bucket": 52928
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 46,
+    "bucket": 59381
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 47,
+    "bucket": 6775
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 48,
+    "bucket": 98188
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 49,
+    "bucket": 72887
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": "",
+    "bucket": 38353
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": "東京",
+    "bucket": 83193
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": "🍏",
+    "bucket": 2322
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": "u1",
+    "bucket": 28321
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": "42",
+    "bucket": 78181
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": -1,
+    "bucket": 47668
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": null,
+    "bucket": 0
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": true,
+    "bucket": 0
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": 1.5,
+    "bucket": 0
+  },
+  {
+    "flagKey": "checkout",
+    "salt": "k3j9q2m8x7c4v1b6",
+    "value": [],
+    "bucket": 0
+  }
+]
