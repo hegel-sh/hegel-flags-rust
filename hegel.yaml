@@ -56,6 +56,6 @@ spec:
           input: source
           command: [cargo, test, --locked, -p, hegel-flags, --no-default-features, --features, json]
         - type: test
-          name: Rustdoc
+          name: Build API documentation
           input: source
           command: [cargo, doc, --workspace, --locked, --no-deps]
