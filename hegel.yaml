@@ -23,6 +23,7 @@ spec:
   triggers:
     - push: {branches: [main]}
     - pull_request: {branches: [main]}
+  # Release planning is declarative. Registry publication requires separate enrollment.
   release:
     branch: main
     strategy: conventional-commits
