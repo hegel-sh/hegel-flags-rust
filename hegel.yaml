@@ -1,0 +1,60 @@
+apiVersion: hegel/v1
+kind: Application
+metadata:
+  name: hegel-flags-rust
+  owner: hegel-staff
+spec:
+  components:
+    - repo: hegel-sh/hegel-flags-rust
+      role: library
+      branch: main
+  pipelines:
+    - name: sdk-ci
+  knowledge:
+    - path: README.md
+      kind: guide
+---
+apiVersion: hegel/v1
+kind: Pipeline
+metadata:
+  name: sdk-ci
+  owner: hegel-staff
+spec:
+  triggers:
+    - push: {branches: [main]}
+    - pull_request: {branches: [main]}
+  release:
+    branch: main
+    strategy: conventional-commits
+    group: rust-sdk
+    packages: [hegel-flags-eval, hegel-flags]
+    channel: alpha
+    approval: release-pr
+  stages:
+    - name: Validate
+      steps:
+        - {type: checkout, name: Checkout, output: source}
+        - type: test
+          name: Formatting
+          input: source
+          command: [cargo, fmt, --all, --, --check]
+        - type: test
+          name: Clippy
+          input: source
+          command: [cargo, clippy, --workspace, --locked, --all-targets, --all-features, --, -D, warnings]
+        - type: test
+          name: Default tests
+          input: source
+          command: [cargo, test, --workspace, --locked]
+        - type: test
+          name: Offline tests
+          input: source
+          command: [cargo, test, --workspace, --locked, --no-default-features]
+        - type: test
+          name: JSON tests
+          input: source
+          command: [cargo, test, --locked, -p, hegel-flags, --no-default-features, --features, json]
+        - type: test
+          name: Rustdoc
+          input: source
+          command: [cargo, doc, --workspace, --locked, --no-deps]
