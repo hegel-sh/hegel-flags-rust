@@ -1,11 +1,11 @@
 [package]
 name = "hegel-flags"
 description = "Local feature flag evaluation for Hegel (hegel-flags)"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 edition = "2021"
 rust-version = "1.88"
 license = "MIT OR Apache-2.0"
-publish = false
+publish = ["crates-io"]
 repository = "https://github.com/hegel-sh/hegel-flags-rust"
 documentation = "https://docs.rs/hegel-flags"
 keywords = ["feature-flags", "feature-toggles", "rollout", "sdk"]
@@ -17,7 +17,7 @@ json = ["hegel-flags-eval/json"]
 http = ["json", "dep:tokio", "dep:reqwest"]
 
 [dependencies]
-hegel-flags-eval = { version = "0.1", path = "../hegel-flags-eval", default-features = false }
+hegel-flags-eval = { version = "=0.1.0-alpha.1", path = "../hegel-flags-eval", default-features = false }
 tracing = "0.1"
 tokio = { version = "1", features = ["rt", "time", "sync", "macros"], optional = true }
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"], optional = true }

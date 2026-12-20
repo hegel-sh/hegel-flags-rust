@@ -1,11 +1,11 @@
 [package]
 name = "hegel-flags-eval"
 description = "Local feature flag evaluation for Hegel (hegel-flags-eval)"
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 edition = "2021"
 rust-version = "1.88"
 license = "MIT OR Apache-2.0"
-publish = false
+publish = ["crates-io"]
 repository = "https://github.com/hegel-sh/hegel-flags-rust"
 documentation = "https://docs.rs/hegel-flags-eval"
 keywords = ["feature-flags", "feature-toggles", "rollout", "sdk"]
