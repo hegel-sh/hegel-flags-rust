@@ -2,6 +2,13 @@
 
 This project follows Semantic Versioning and Keep a Changelog.
 
+## 0.1.0-alpha.1 – unreleased
+
+### Added
+
+- feat: initial SDK release
+
+
 ## 0.1.0 – unreleased
 
 ### Added
