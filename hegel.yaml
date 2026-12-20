@@ -48,7 +48,7 @@ spec:
           input: source
           command: [cargo, test, --workspace, --locked]
         - type: test
-          name: Offline tests
+          name: Tests without default features
           input: source
           command: [cargo, test, --workspace, --locked, --no-default-features]
         - type: test
