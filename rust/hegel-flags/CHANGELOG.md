@@ -2,6 +2,13 @@
 
 This project follows Semantic Versioning and Keep a Changelog.
 
+## 0.1.0-alpha.3 – unreleased
+
+### Added
+
+- feat: expose the error kind on evaluation details
+
+
 ## 0.1.0-alpha.2 – unreleased
 
 ### Added
