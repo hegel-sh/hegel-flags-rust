@@ -42,3 +42,31 @@ impl<T> EvaluationDetail<T> {
         }
     }
 }
+
+impl<T> EvaluationDetail<T> {
+    /// Returns whether the caller's fallback was used.
+    pub fn is_fallback(&self) -> bool {
+        self.variation.is_none()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn fallback_indicator_distinguishes_selected_variations() {
+        let fallback = EvaluationDetail {
+            value: false,
+            variation: None,
+            reason: Reason::Error(ErrorKind::NotReady),
+        };
+        let selected = EvaluationDetail {
+            value: false,
+            variation: Some(VariationIndex(0)),
+            reason: Reason::Off,
+        };
+        assert!(fallback.is_fallback());
+        assert!(!selected.is_fallback());
+    }
+}
