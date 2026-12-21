@@ -44,6 +44,10 @@ spec:
           input: source
           command: [cargo, clippy, --workspace, --locked, --all-targets, --all-features, --, -D, warnings]
         - type: test
+          name: All features tests
+          input: source
+          command: [cargo, test, --workspace, --locked, --all-features]
+        - type: test
           name: Default tests
           input: source
           command: [cargo, test, --workspace, --locked]
