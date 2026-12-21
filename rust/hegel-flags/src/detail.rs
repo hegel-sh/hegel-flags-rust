@@ -44,6 +44,14 @@ impl<T> EvaluationDetail<T> {
 }
 
 impl<T> EvaluationDetail<T> {
+    /// Returns the evaluation error, or `None` for a selected variation.
+    pub fn error_kind(&self) -> Option<ErrorKind> {
+        match &self.reason {
+            Reason::Error(kind) => Some(*kind),
+            _ => None,
+        }
+    }
+
     /// Returns whether the caller's fallback was used.
     pub fn is_fallback(&self) -> bool {
         self.variation.is_none()
@@ -66,6 +74,8 @@ mod tests {
             variation: Some(VariationIndex(0)),
             reason: Reason::Off,
         };
+        assert_eq!(fallback.error_kind(), Some(ErrorKind::NotReady));
+        assert_eq!(selected.error_kind(), None);
         assert!(fallback.is_fallback());
         assert!(!selected.is_fallback());
     }
