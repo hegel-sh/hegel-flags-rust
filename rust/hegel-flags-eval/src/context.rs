@@ -70,8 +70,43 @@ impl Context {
         }
         self
     }
+    /// Add an attribute and report invalid names, reserved keys or oversized values.
+    pub fn try_with(mut self, name: &str, value: impl Into<Value>) -> Result<Self, InvalidContext> {
+        let name = AttributeName::new(name)?;
+        let value = value.into();
+        if name.as_str() == "key" || value.encoded_len().is_err() {
+            return Err(InvalidContext::Attribute);
+        }
+        self.attributes.insert(name, value);
+        Ok(self)
+    }
     /// Look up an attribute without coercion.
     pub fn attribute(&self, name: &AttributeName) -> Option<&Value> {
         self.attributes.get(name)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn validated_attributes_reject_reserved_and_invalid_names() {
+        assert!(Context::new("user")
+            .unwrap()
+            .try_with("key", "other")
+            .is_err());
+        assert!(Context::new("user")
+            .unwrap()
+            .try_with("bad name", "value")
+            .is_err());
+        let context = Context::new("user")
+            .unwrap()
+            .try_with("plan", "pro")
+            .unwrap();
+        assert_eq!(
+            context.attribute(&AttributeName::new("plan").unwrap()),
+            Some(&Value::from("pro"))
+        );
     }
 }
