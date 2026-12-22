@@ -2,6 +2,13 @@
 
 This project follows Semantic Versioning and Keep a Changelog.
 
+## 0.1.0-alpha.4 – unreleased
+
+### Added
+
+- feat: add validated context attribute insertion
+
+
 ## 0.1.0-alpha.3 – unreleased
 
 ### Added
